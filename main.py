@@ -84,10 +84,8 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
         user_data[user] = {"Start Work": [], "Smoke": [], "Toilet": [], "Eat": [], "Back to Seat": [], "Off Work": None, "Away": None, "warning_sent": False, "chat_id": None}
 
     msg = (
-        "✨ <b>Welcome to Work Tracker Bot
-خوش آمدید ورک ٹریکر بوٹ میں</b>\n\n"
-        "📌 <b>Status:
-اسٹیٹس:</b> Ready to track your activity\n"
+        "✨ <b>Welcome to Work Tracker Bot</b>\n✨ <b>خوش آمدید ورک ٹریکر بوٹ میں</b>\n\n"
+        "📌 <b>Status:</b> Ready to track your activity\n📌 <b>اسٹیٹس:</b> سرگرمی ٹریک کرنے کے لیے تیار\n"
         "📱 Use the buttons below to control your workflow\n\n"
         "🚀 <b>Let’s get productive!</b>"
     )
@@ -136,8 +134,7 @@ async def handle_button(update: Update, context: ContextTypes.DEFAULT_TYPE):
     # ---------- DAILY LIMIT CHECK ----------
     if action == "Smoke" and len(u["Smoke"]) >= 5:
         await update.message.reply_text(
-            "🚫 <b>Daily Smoke Limit Exceeded
-روزانہ اسموک کی حد ختم ہو گئی</b>\n"
+            "🚫 <b>Daily Smoke Limit Exceeded</b>\n🚫 <b>روزانہ اسموک کی حد ختم ہو گئی</b>\n"
             "💰 You cannot take more than 5 Smoke breaks per day\n"
             "<b>Violation may result in 2000 PKR fine</b>",
             parse_mode=ParseMode.HTML
@@ -146,8 +143,7 @@ async def handle_button(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
     if action == "Toilet" and len(u["Toilet"]) >= 5:
         await update.message.reply_text(
-            "🚫 <b>Daily Toilet Limit Exceeded
-روزانہ ٹوائلٹ کی حد ختم ہو گئی</b>\n"
+            "🚫 <b>Daily Toilet Limit Exceeded</b>\n🚫 <b>روزانہ ٹوائلٹ کی حد ختم ہو گئی</b>\n"
             "💰 You cannot take more than 5 Toilet breaks per day\n"
             "<b>Violation may result in 2000 PKR fine</b>",
             parse_mode=ParseMode.HTML
@@ -156,8 +152,7 @@ async def handle_button(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
     if action == "Eat" and len(u["Eat"]) >= 1:
         await update.message.reply_text(
-            "🚫 <b>Daily Eat Limit Exceeded
-روزانہ کھانے کی حد ختم ہو گئی</b>\n"
+            "🚫 <b>Daily Eat Limit Exceeded</b>\n🚫 <b>روزانہ کھانے کی حد ختم ہو گئی</b>\n"
             "💰 You cannot take more than 1 Eat break per day\n"
             "<b>Violation may result in 2000 PKR fine</b>",
             parse_mode=ParseMode.HTML
