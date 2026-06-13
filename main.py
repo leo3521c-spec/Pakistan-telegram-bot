@@ -207,8 +207,7 @@ async def handle_button(update: Update, context: ContextTypes.DEFAULT_TYPE):
         total_count = len(u[away_action])
 
         msg = (
-            "🪑 <b>Back to Seat Recorded
-سیٹ پر واپسی ریکارڈ ہو گئی</b>\n\n"
+            "🪑 <b>Back to Seat Recorded</b>\n🪑 <b>سیٹ پر واپسی ریکارڈ ہو گئی</b>\n\n"
             f"📌 <b>Break Type:</b> {away_action}\n"
             f"⌚ <b>Return Time:</b> {time_str(now)}\n\n"
             f"⏱ <b>Session Duration:</b> {format_duration(duration)}\n"
@@ -234,8 +233,7 @@ async def handle_button(update: Update, context: ContextTypes.DEFAULT_TYPE):
         count = ordinal(len(u["Start Work"]))
 
         msg = (
-            "🟢 <b>Work Session Started
-کام کا سیشن شروع ہو گیا</b>\n\n"
+            "🟢 <b>Work Session Started</b>\n🟢 <b>کام کا سیشن شروع ہو گیا</b>\n\n"
             f"⌚ <b>Start Time:</b> {time_str(now)}\n"
             f"📊 <b>Session Count:</b> {count}\n\n"
             "💼 Stay focused and productive!"
@@ -267,10 +265,8 @@ async def handle_button(update: Update, context: ContextTypes.DEFAULT_TYPE):
         total_working = (now - u["Start Work"][0]) - total_away_time
 
         msg = (
-            "📊 <b>Work Summary Report
-کام کی رپورٹ</b>\n\n"
-            "✅ <b>Status:
-اسٹیٹس:</b> Work Completed\n\n"
+            "📊 <b>Work Summary Report</b>\n📊 <b>کام کی رپورٹ</b>\n\n"
+            "✅ <b>Status:</b> Work Completed\n✅ <b>اسٹیٹس:</b> کام مکمل ہو گیا\n\n"
             f"🕒 <b>Start Times:</b> {start_times}\n\n"
             f"{summary}\n"
             f"⏱ <b>Net Working Time:</b> {format_duration(total_working)}\n\n"
